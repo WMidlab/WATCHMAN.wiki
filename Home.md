@@ -7,6 +7,10 @@ Hendriks Jonathan - Vasiliy Shebalin
 
 ![wm_idlab_team](https://user-images.githubusercontent.com/40073656/46239999-9f211680-c33c-11e8-9efb-818d534a5cf7.jpg)
 
+### Bitstream Generated with Vivado 2018.2
+
+### TC FMC board uses 2.5V CMOS logic levels
+
 [Firmware Structure](https://github.com/WMidlab/WATCHMAN/wiki/Firmware-Structure)
 
 [Python Scripts Documentation](https://github.com/WMidlab/WATCHMAN/wiki/Python-Scripts)
