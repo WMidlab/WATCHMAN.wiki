@@ -4,6 +4,8 @@ Return to [WATCHMAN Wiki home](https://github.com/WMidlab/WATCHMAN/wiki)
 
 ### IDL_18_030
 
+[TC FMC Board Details & Status](https://github.com/WMidlab/WATCHMAN/wiki/TC-FMC-Board-Details&Status)
+
 ## Schematic
 [Schematic for TARGETC FMC board](https://www.phys.hawaii.edu/~idlab/taskAndSchedule/PCBs/IDL_18_030/WATCHMAN_TC_prototype_revC.pdf)
 
