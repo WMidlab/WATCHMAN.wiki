@@ -1,3 +1,5 @@
+https://github.com/WMidlab/WATCHMAN/wiki/TARGETC-FMC-Prototype-Board/_edit
+
 | BOARD ID# | TARGETC S/N | Comments                                                | Status        |
 |-----------|-------------|---------------------------------------------------------|---------------|
 | 1         | 0748        |                                                       |DAC working |
